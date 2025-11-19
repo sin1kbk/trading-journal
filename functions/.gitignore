@@ -1,8 +1,10 @@
-# Add the Firebase-specific files to your .gitignore:
-# https://firebase.google.com/docs/functions/handle-dependencies#add_the_firebase-specific_files_to_your_gitignore
+# Compiled JavaScript files
+lib/**/*.js
+lib/**/*.js.map
 
-# ignore the node_modules directory
+# TypeScript v1 declaration files
+typings/
+
+# Node.js dependency directory
 node_modules/
-
-# ignore the lib directory
-lib/
+*.local
