@@ -1,0 +1,8 @@
+# Add the Firebase-specific files to your .gitignore:
+# https://firebase.google.com/docs/functions/handle-dependencies#add_the_firebase-specific_files_to_your_gitignore
+
+# ignore the node_modules directory
+node_modules/
+
+# ignore the lib directory
+lib/
